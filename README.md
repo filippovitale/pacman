@@ -1,3 +1,5 @@
+
+
 Pac-Man
 =======
 
@@ -132,7 +134,7 @@ Feel free to report any inaccuracies that may detract or simply annoy.  Any reve
 Navigating the Repository
 -------------------------
 - all javascript source files are located in the "src/" directory
-- "build.sh" file concatenates all the source files into "pacman.js" in the top directory
+- "build.sh" file concatenates all the source files into "pacman.js" in the top directory and builds "debug.htm"
 - "debug.htm" displays the game by using the "src/*.js" files
 - "index.htm" displays the game by using the "pacman.js" file only
 - the "fruit" directory contains notes and diagrams on Ms. Pac-Man fruit paths
